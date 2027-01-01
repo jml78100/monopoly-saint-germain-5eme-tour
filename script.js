@@ -10,7 +10,7 @@
     5: [0,2,4,6,8],
     6: [0,2,3,5,6,8]
   };
-  var QUESTION = "Tu es arrivé (e) Rue Péreire. Quelle ville de la côte Atlantique se développe sous leur influence ?";
+  var QUESTION = "Tu es arrivé (e) Rue Péreire. Célèbres entrepreneurs et financiers du XIXè siecle, ils ont fondé la première compagnie des chemins de fer en France Quelle ville de la côte Atlantique se développe sous leur influence ?";
 
   var dieA = document.getElementById("dieA");
   var dieB = document.getElementById("dieB");
